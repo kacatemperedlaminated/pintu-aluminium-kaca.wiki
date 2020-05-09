@@ -1,8 +1,2 @@
-**[info produk yang terkait](https://github.com/kacatemperedlaminated/daftar-harga-jual-pabrikasi-pemasangan/wiki)**
-
-Gee One Decoration :1234: 
-
-* 021/93509906
-* 085811430611
+* 087878535337
 * 081281140189
-* BBM 59A80EC2
